@@ -1,5 +1,7 @@
 # Sistema de Segurança Inteligente com IA (YOLO11 + Tkinter)
 
+![Capa do Projeto](capa.jpg)
+
 Este projeto é um Sistema de Segurança e Monitoramento em tempo real que utiliza Visão Computacional para detectar pessoas e salvar alertas fotográficos automaticamente. Ele conta com uma interface gráfica moderna e de alto contraste (estilo futurista/cyberpunk).
 
 ## 🚀 Funcionalidades
@@ -22,3 +24,4 @@ Este projeto é um Sistema de Segurança e Monitoramento em tempo real que utili
 1. Instale as dependências:
    ```bash
    pip install -r requirements.txt
+   ```
